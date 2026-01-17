@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Details</title>
+</head>
+<body>
+
+  <%- include('partials/navbar') %>
+
+  <h1>Hotel Details</h1> 
+
+  <p><%= foundHotel.hotelName %></p>
+  <p><%= foundHotel.stars %></p>
+  <p><%= foundHotel.city %></p>
+
+  <form action="/hotels/delete/<%= foundHotel._id %>" method="POST">
+    <button type="submit">Delete</button>
+  </form>
+
+  <a href="/hotels">Go back to Hotels</a>
+
+</body>
+</html>

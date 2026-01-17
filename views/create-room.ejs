@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Create Room</h1>
+    <form action="/rooms/new" method="post">
+    <label for="">Room Number</label>
+    <input type="text" name="roomNumber"> 
+    <label for="">Space</label>
+    <input type="text" name="space">
+
+    <select name="hotelName">
+    <% allHotel.forEach((onehotel)=>{%>
+      <option value="<%=onehotel._id%>"> <%= onehotel.hotelName %></option>  
+    <% })%>
+    </select>
+    <button> Create</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All Hotels</h1>
+     <%- include('partials/navbar') %>
+
+   <% allHotels.forEach((oneHotel)=>{%>
+
+        <p> <%= oneHotel.hotelName%></p>
+    <p> <%= oneHotel.stars%></p>
+    <p> <%= oneHotel.city%></p>
+
+    <a href="/hotels/<%= oneHotel._id%>">View Details</a>
+    
+    <%}) %>
+
+   
+</body>
+</html>
